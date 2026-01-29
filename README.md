@@ -1,0 +1,1 @@
+# Discord AI Bot + Dashboard 🤖\n\nDeze bot bevat een web dashboard (Flask).\n\n## Start bot\npython bot.py\n\n## Start dashboard\npython dashboard.py\n
